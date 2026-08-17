@@ -1,0 +1,68 @@
+﻿@page
+@model IndexModel
+
+@{
+    ViewData["Title"] = "SignalR Chat";
+}
+
+<div class="container mt-5">
+
+    <div class="text-center mb-4">
+        <h1>SignalR Chat Hub</h1>
+        <p class="lead">
+            Real-time messaging using ASP.NET Core SignalR
+        </p>
+    </div>
+
+    <div class="card shadow">
+
+        <div class="card-body">
+
+            <div class="mb-3">
+
+                <label for="userInput" class="form-label">
+                    User Name
+                </label>
+
+                <input type="text"
+                       id="userInput"
+                       class="form-control"
+                       placeholder="Enter your name" />
+
+            </div>
+
+            <div class="mb-3">
+
+                <label for="messageInput" class="form-label">
+                    Message
+                </label>
+
+                <input type="text"
+                       id="messageInput"
+                       class="form-control"
+                       placeholder="Enter your message" />
+
+            </div>
+
+            <button id="sendButton"
+                    class="btn btn-primary">
+                Send Message
+            </button>
+
+            <hr />
+
+            <h4>Messages</h4>
+
+            <ul id="messageList"
+                class="list-group">
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="~/js/signalr/dist/browser/signalr.js"></script>
+
+<script src="~/js/chat.js"></script>
